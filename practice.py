@@ -31,4 +31,50 @@
 # except Exception as e:
 #     print(e)
 
+#Области видимости
 
+# number = 10 #Global
+#
+# def calculate():
+#     number = 11
+#
+#     if 1: #enclosing
+#         number = 12
+#
+#         if 2: #local
+#             number = 13
+#     print(number)
+#
+# print(number)
+# calculate()
+# print(number)
+# number = 35
+# print(number)
+# calculate()
+
+# number = 10
+#
+# def outer():
+#     global number
+#     new_number = number
+#     new_number += 1
+#     print(new_number)
+#
+#     def inner():
+#         global number
+#         number = number + 3
+#         nonlocal new_number
+#         new_number += 3
+#         print(number)
+#         print(new_number)
+#
+#         def inner2():
+#             global number
+#             nonlocal new_number
+#             new_number = 3
+#             print(new_number)
+#         inner2()
+#     inner()
+#
+# print(number)
+# outer()

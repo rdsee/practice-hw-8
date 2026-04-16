@@ -97,3 +97,25 @@
 # result()
 # result()
 # result()
+
+#Recursion
+#
+# def factorial(n):
+#     if n <= 1:
+#         return 1
+#
+#     return n * factorial(n-1)
+#
+# print(factorial(5))
+#
+# # Recursion example: countdown
+# def countdown(n):
+#     if n <= 0:        # база: стоп
+#         print("Go!")
+#         return
+#
+#     print(n)
+#     countdown(n - 1)  # вызываем себя, но n становится меньше
+#
+# countdown(5)
+

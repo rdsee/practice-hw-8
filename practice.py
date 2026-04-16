@@ -78,3 +78,22 @@
 #
 # print(number)
 # outer()
+# Closure
+
+# def outer():
+#     number = 10
+#     print("Outer")
+#     test = 1
+#     test2 = 2
+#
+#     def inner():
+#         nonlocal number
+#         number += 1
+#         print(number)
+#
+#     return inner
+#
+# result = outer()
+# result()
+# result()
+# result()
